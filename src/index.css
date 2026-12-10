@@ -3,10 +3,14 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --nav-offset: 5.25rem;
+  }
+
   html {
     scroll-behavior: smooth;
     scroll-snap-type: y proximity;
-    scroll-padding-top: 5.5rem;
+    scroll-padding-top: var(--nav-offset);
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
   }
 
@@ -17,10 +21,16 @@
     }
   }
 
+  /* Main sections snap cleanly at their top boundary without double-offsetting */
   section[id] {
-    scroll-margin-top: 5.5rem;
     scroll-snap-align: start;
     scroll-snap-stop: always;
+  }
+
+  /* Optional sub-landmarks inside tall sections use normal stop so users never get stuck */
+  [data-snap-sub] {
+    scroll-snap-align: start;
+    scroll-snap-stop: normal;
   }
 }
 

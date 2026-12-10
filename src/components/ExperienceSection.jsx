@@ -183,7 +183,11 @@ export default function ExperienceSection({ lang, t }) {
         {/* ============================================================
             PART 2: SCRAPBOOK NOTEBOOK EXPERIENCE TIMELINE (7 Roles)
            ============================================================ */}
-        <div className="relative rounded-3xl border-2 border-slate-900 bg-graph-paper p-5 shadow-paper sm:p-8 md:p-10 dark:border-slate-500">
+        <div
+          id="experience-timeline"
+          data-snap-sub
+          className="relative rounded-3xl border-2 border-slate-900 bg-graph-paper p-5 shadow-paper sm:p-8 md:p-10 dark:border-slate-500"
+        >
           {/* Decorative Spiral Binding Dots along Top */}
           <div
             aria-hidden="true"
