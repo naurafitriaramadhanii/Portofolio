@@ -107,11 +107,19 @@
   text-shadow: 4px 4px 0px #020617;
 }
 
-/* Crisp Hero Title Shadow */
+/* Crisp Retro Pixel Title Shadow */
 .hero-title-shadow {
-  text-shadow: 3px 3px 0px #bfdbfe;
+  text-shadow: 3px 3px 0px #facc15, 5px 5px 0px #0f172a;
 }
 
 .dark .hero-title-shadow {
-  text-shadow: 3px 3px 0px #0f172a;
+  text-shadow: 3px 3px 0px #ec4899, 5px 5px 0px #020617;
+}
+
+.section-pixel-shadow {
+  text-shadow: 2px 2px 0px #facc15, 4px 4px 0px rgba(15, 23, 42, 0.85);
+}
+
+.dark .section-pixel-shadow {
+  text-shadow: 2px 2px 0px #ec4899, 4px 4px 0px #020617;
 }

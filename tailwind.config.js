@@ -6,7 +6,7 @@ export default {
     extend: {
       fontFamily: {
         pixel: ['"Silkscreen"', 'monospace'],
-        bitmap: ['"Pixelify Sans"', '"Silkscreen"', 'monospace'],
+        bitmap: ['"Jersey 10"', '"Pixelify Sans"', 'monospace'],
         sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'monospace'],
       },

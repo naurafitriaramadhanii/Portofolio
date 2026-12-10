@@ -47,14 +47,14 @@ export default function HeroSection({ t }) {
           </div>
 
           {/* Selection Bounding Box around Title */}
-          <div className="relative mx-auto mb-6 max-w-fit border-2 border-dashed border-blue-600 bg-paper/85 px-6 py-4 sm:px-10 sm:py-5 dark:border-sky-400 dark:bg-slate-900/75">
+          <div className="relative mx-auto mb-6 max-w-fit border-2 border-dashed border-blue-600 bg-white/95 px-7 py-4 sm:px-12 sm:py-5 dark:border-sky-400 dark:bg-slate-950/85">
             {/* 4 Corner Handles */}
             <span className="absolute -left-1.5 -top-1.5 h-3 w-3 border-2 border-blue-600 bg-white dark:border-sky-400" />
             <span className="absolute -right-1.5 -top-1.5 h-3 w-3 border-2 border-blue-600 bg-white dark:border-sky-400" />
             <span className="absolute -bottom-1.5 -left-1.5 h-3 w-3 border-2 border-blue-600 bg-white dark:border-sky-400" />
             <span className="absolute -bottom-1.5 -right-1.5 h-3 w-3 border-2 border-blue-600 bg-white dark:border-sky-400" />
 
-            <h1 className="hero-title-shadow text-center font-bitmap text-5xl font-bold leading-none tracking-[0.08em] text-blue-700 sm:text-6xl md:text-7xl dark:text-sky-200">
+            <h1 className="hero-title-shadow text-center font-bitmap text-6xl font-normal leading-none tracking-[0.1em] text-blue-700 sm:text-7xl md:text-8xl dark:text-sky-200">
               PORTOFOLIO
             </h1>
           </div>

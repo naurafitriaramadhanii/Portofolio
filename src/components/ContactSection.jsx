@@ -109,7 +109,7 @@ export default function ContactSection({ t }) {
             {/* Left: Direct Channels */}
             <div className="flex flex-col justify-between md:col-span-5">
               <div>
-                <h2 className="pixel-shadow-blue font-pixel text-3xl font-bold text-blue-600 dark:text-sky-300">
+                <h2 className="section-pixel-shadow font-bitmap text-4xl font-normal tracking-wider text-blue-700 sm:text-5xl dark:text-sky-200">
                   {t.contact.sectionTitle}
                 </h2>
                 <p className="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">

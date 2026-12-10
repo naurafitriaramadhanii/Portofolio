@@ -106,25 +106,24 @@ export const TRANSLATIONS = {
       skillsHeading: 'Technical Skills & Tools',
     },
     experience: {
-      kicker: '03 / EXPERIENCE & CERTIFICATIONS',
-      sectionTitle: 'EXPERIENCE & CERTIFICATIONS',
-      subtitle:
-        'Course certifications and organizational track record from LinkedIn — click the card stack to cycle to the next card and loop back.',
-      deckTitle: 'EXPERIENCE_DECK.LOG',
-      activeCardLabel: 'ACTIVE CARD',
-      prevBtn: 'PREVIOUS',
-      nextBtn: 'NEXT',
-      clickHint: 'Click card for next →',
+      certKicker: 'VERIFIED CREDENTIALS',
+      certTitle: 'CERTIFICATES & LICENSES',
+      certSubtitle:
+        'Click any pinned certificate to inspect it in full resolution or open the original credential.',
+      zoomLabel: 'Zoom Certificate',
+      openPdfLabel: 'Open PDF',
       credentialLabel: 'Credential ID',
-      viewCredential: 'Show Credential',
+      closeLabel: 'Close preview',
+      expKicker: 'CAMPUS & ORGANIZATIONS',
+      expTitle: 'EXPERIENCE TIMELINE',
+      expSubtitle:
+        'Organizational leadership, campus committees, and event coordination roles throughout my academic journey.',
+      ongoingBadge: 'Active Now',
       filters: {
-        all: 'All',
-        certification: 'Licenses & Certifications',
-        experience: 'Experience',
-      },
-      typeBadge: {
-        certification: 'CERTIFICATION',
-        experience: 'EXPERIENCE',
+        all: 'All Roles',
+        ongoing: 'Active Now',
+        campus: 'ITS & Campus',
+        organization: 'Organizations',
       },
     },
     projects: {
@@ -209,25 +208,24 @@ export const TRANSLATIONS = {
       skillsHeading: 'Keahlian Teknis & Tools',
     },
     experience: {
-      kicker: '03 / PENGALAMAN & SERTIFIKASI',
-      sectionTitle: 'PENGALAMAN & SERTIFIKASI',
-      subtitle:
-        'Sertifikat kursus dan rekam jejak kepanitiaan serta organisasi dari LinkedIn — klik tumpukan kartu untuk berganti ke kartu berikutnya dan kembali ke awal.',
-      deckTitle: 'EXPERIENCE_DECK.LOG',
-      activeCardLabel: 'KARTU AKTIF',
-      prevBtn: 'SEBELUMNYA',
-      nextBtn: 'BERIKUTNYA',
-      clickHint: 'Klik kartu untuk lanjut →',
+      certKicker: 'KREDENSIAL TERVERIFIKASI',
+      certTitle: 'SERTIFIKAT & LISENSI',
+      certSubtitle:
+        'Klik gambar sertifikat mana saja untuk memperbesar tampilan penuh atau membuka berkas sertifikat asli.',
+      zoomLabel: 'Perbesar',
+      openPdfLabel: 'Buka PDF',
       credentialLabel: 'ID Kredensial',
-      viewCredential: 'Lihat Sertifikat',
+      closeLabel: 'Tutup pratinjau',
+      expKicker: 'KAMPUS & ORGANISASI',
+      expTitle: 'JEJAK PENGALAMAN',
+      expSubtitle:
+        'Pengalaman kepemimpinan organisasi, kepanitiaan kampus ITS, dan koordinasi acara selama masa studi.',
+      ongoingBadge: 'Aktif Saat Ini',
       filters: {
-        all: 'Semua',
-        certification: 'Lisensi & Sertifikasi',
-        experience: 'Pengalaman',
-      },
-      typeBadge: {
-        certification: 'SERTIFIKASI',
-        experience: 'PENGALAMAN',
+        all: 'Semua Peran',
+        ongoing: 'Aktif Saat Ini',
+        campus: 'ITS & Kampus',
+        organization: 'Organisasi',
       },
     },
     projects: {

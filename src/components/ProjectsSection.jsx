@@ -67,7 +67,7 @@ export default function ProjectsSection({ lang, t }) {
         <div className="mb-7 flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
             <div className="flex items-center gap-2">
-              <h2 className="pixel-shadow font-pixel text-3xl font-bold tracking-wider text-white sm:text-4xl">
+              <h2 className="pixel-shadow font-bitmap text-4xl font-normal tracking-wider text-white sm:text-5xl">
                 {t.projects.sectionTitle}
               </h2>
               <ChevronsRight className="h-8 w-8 text-sticker-yellow" strokeWidth={3} />

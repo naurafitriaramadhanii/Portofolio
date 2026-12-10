@@ -93,7 +93,7 @@ export default function AboutSection({ lang, t }) {
 
               {/* Section Header */}
               <div className="mb-5 flex flex-wrap items-center gap-3 border-b-2 border-dashed border-slate-300 pb-4 dark:border-slate-700">
-                <h2 className="pixel-shadow-blue font-pixel text-3xl font-bold tracking-wide text-blue-600 sm:text-4xl dark:text-sky-300">
+                <h2 className="section-pixel-shadow font-bitmap text-4xl font-normal tracking-wider text-blue-700 sm:text-5xl dark:text-sky-200">
                   {t.about.sectionTitle}
                 </h2>
                 <span className="rounded-full border border-slate-900 bg-white px-3 py-0.5 font-mono text-xs font-semibold text-slate-700 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-200">
