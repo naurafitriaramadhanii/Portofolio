@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* Blueprint / Cutting-Mat Grid Background */
+.bg-blueprint {
+  background-color: #1d5ce0;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.14) 1px, transparent 1px),
+    linear-gradient(to right, rgba(255, 255, 255, 0.28) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.28) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
+}
+
+.dark .bg-blueprint {
+  background-color: #0b132b;
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.08) 1px, transparent 1px),
+    linear-gradient(to right, rgba(56, 189, 248, 0.18) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.18) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
+}
+
+/* Graph Paper Grid Texture */
+.bg-graph-paper {
+  background-color: #faf7f0;
+  background-image:
+    linear-gradient(to right, rgba(59, 130, 246, 0.11) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.11) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.dark .bg-graph-paper {
+  background-color: #162033;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Lined Notebook Paper */
+.bg-lined-paper {
+  background-color: #faf7f0;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 27px,
+    rgba(59, 130, 246, 0.18) 28px
+  );
+}
+
+.dark .bg-lined-paper {
+  background-color: #1a263b;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 27px,
+    rgba(148, 163, 184, 0.14) 28px
+  );
+}
+
+/* Corkboard / Wood Desk Frame */
+.bg-corkboard {
+  background-color: #c79b6b;
+  background-image:
+    radial-gradient(rgba(120, 72, 32, 0.16) 1px, transparent 1px),
+    radial-gradient(rgba(255, 235, 205, 0.18) 1px, transparent 1px);
+  background-size: 18px 18px;
+  background-position: 0 0, 9px 9px;
+}
+
+.dark .bg-corkboard {
+  background-color: #3a271b;
+  background-image:
+    radial-gradient(rgba(0, 0, 0, 0.28) 1px, transparent 1px),
+    radial-gradient(rgba(217, 160, 102, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+  background-position: 0 0, 9px 9px;
+}
+
+/* Spiral / Notebook Torn Top Edge */
+.notebook-perforation {
+  background-image: radial-gradient(circle at 12px 10px, transparent 6px, currentColor 6.5px);
+  background-size: 24px 20px;
+  background-repeat: repeat-x;
+}
+
+/* Retro Pixel Title Shadow */
+.pixel-shadow {
+  text-shadow: 4px 4px 0px #0f172a;
+}
+
+.pixel-shadow-blue {
+  text-shadow: 4px 4px 0px #1e3a8a;
+}
+
+.dark .pixel-shadow-blue {
+  text-shadow: 4px 4px 0px #020617;
+}
