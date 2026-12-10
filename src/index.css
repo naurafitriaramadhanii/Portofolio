@@ -5,11 +5,22 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-snap-type: y proximity;
+    scroll-padding-top: 5.5rem;
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+      scroll-snap-type: none;
+    }
   }
 
   section[id] {
     scroll-margin-top: 5.5rem;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
   }
 }
 

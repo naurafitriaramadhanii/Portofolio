@@ -7,10 +7,11 @@ import ExperienceSection from './components/ExperienceSection';
 import ProjectsSection from './components/ProjectsSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
-import useSectionScroll from './hooks/useSectionScroll';
+import SectionNavRail from './components/SectionNavRail';
+import useActiveSection from './hooks/useActiveSection';
 
 export default function App() {
-  useSectionScroll();
+  const activeSection = useActiveSection();
 
   const [lang, setLang] = useState(() => {
     try {
@@ -60,8 +61,10 @@ export default function App() {
         setLang={setLang}
         darkMode={darkMode}
         setDarkMode={setDarkMode}
+        activeSection={activeSection}
         t={t}
       />
+      <SectionNavRail activeSection={activeSection} t={t} />
       <main>
         <HeroSection t={t} />
         <AboutSection lang={lang} t={t} />

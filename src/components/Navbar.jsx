@@ -1,15 +1,15 @@
 import { useState } from 'react';
 import { Moon, Sun, Globe, Menu, X } from 'lucide-react';
 
-export default function Navbar({ lang, setLang, darkMode, setDarkMode, t }) {
+export default function Navbar({ lang, setLang, darkMode, setDarkMode, activeSection, t }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navItems = [
-    { href: '#home', label: t.nav.home },
-    { href: '#about', label: t.nav.about },
-    { href: '#experience', label: t.nav.experience },
-    { href: '#projects', label: t.nav.projects },
-    { href: '#contact', label: t.nav.contact },
+    { id: 'home', href: '#home', label: t.nav.home },
+    { id: 'about', href: '#about', label: t.nav.about },
+    { id: 'experience', href: '#experience', label: t.nav.experience },
+    { id: 'projects', href: '#projects', label: t.nav.projects },
+    { id: 'contact', href: '#contact', label: t.nav.contact },
   ];
 
   return (
@@ -28,15 +28,22 @@ export default function Navbar({ lang, setLang, darkMode, setDarkMode, t }) {
 
         {/* Desktop Links */}
         <div className="hidden items-center gap-1 md:flex">
-          {navItems.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className="rounded-lg px-3 py-1.5 text-sm font-semibold text-slate-700 transition hover:bg-blue-100 hover:text-blue-700 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-sky-300"
-            >
-              {item.label}
-            </a>
-          ))}
+          {navItems.map((item) => {
+            const isActive = activeSection === item.id;
+            return (
+              <a
+                key={item.href}
+                href={item.href}
+                className={`rounded-lg px-3 py-1.5 text-sm font-semibold transition ${
+                  isActive
+                    ? 'border border-slate-900 bg-sticker-yellow text-slate-900 shadow-stickerSm dark:border-sky-400 dark:bg-sky-500 dark:text-slate-950'
+                    : 'text-slate-700 hover:bg-blue-100 hover:text-blue-700 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-sky-300'
+                }`}
+              >
+                {item.label}
+              </a>
+            );
+          })}
         </div>
 
         {/* Toggles */}
