@@ -74,6 +74,7 @@ export const TRANSLATIONS = {
     nav: {
       home: 'Home',
       about: 'About',
+      experience: 'Experience',
       projects: 'Projects',
       contact: 'Contact',
     },
@@ -103,6 +104,28 @@ export const TRANSLATIONS = {
         'During my studies, I have developed an understanding of programming, database management, data analysis, statistical methods, and data visualization. I have applied this knowledge through various academic projects and assignments, where I had the opportunity to work with different tools and technologies.',
       ],
       skillsHeading: 'Technical Skills & Tools',
+    },
+    experience: {
+      kicker: '03 / EXPERIENCE & CERTIFICATIONS',
+      sectionTitle: 'EXPERIENCE & CERTIFICATIONS',
+      subtitle:
+        'Course certifications and organizational track record from LinkedIn — click the card stack to cycle to the next card and loop back.',
+      deckTitle: 'EXPERIENCE_DECK.LOG',
+      activeCardLabel: 'ACTIVE CARD',
+      prevBtn: 'PREVIOUS',
+      nextBtn: 'NEXT',
+      clickHint: 'Click card for next →',
+      credentialLabel: 'Credential ID',
+      viewCredential: 'Show Credential',
+      filters: {
+        all: 'All',
+        certification: 'Licenses & Certifications',
+        experience: 'Experience',
+      },
+      typeBadge: {
+        certification: 'CERTIFICATION',
+        experience: 'EXPERIENCE',
+      },
     },
     projects: {
       sectionTitle: 'CONTENTS',
@@ -154,6 +177,7 @@ export const TRANSLATIONS = {
     nav: {
       home: 'Beranda',
       about: 'Tentang',
+      experience: 'Pengalaman',
       projects: 'Proyek',
       contact: 'Kontak',
     },
@@ -183,6 +207,28 @@ export const TRANSLATIONS = {
         'Selama masa studi, saya telah membangun pemahaman dalam pemrograman, manajemen basis data, analisis data, metode statistika, dan visualisasi data. Pengetahuan tersebut telah saya terapkan melalui berbagai proyek akademik dan tugas perkuliahan menggunakan beragam perangkat dan teknologi.',
       ],
       skillsHeading: 'Keahlian Teknis & Tools',
+    },
+    experience: {
+      kicker: '03 / PENGALAMAN & SERTIFIKASI',
+      sectionTitle: 'PENGALAMAN & SERTIFIKASI',
+      subtitle:
+        'Sertifikat kursus dan rekam jejak kepanitiaan serta organisasi dari LinkedIn — klik tumpukan kartu untuk berganti ke kartu berikutnya dan kembali ke awal.',
+      deckTitle: 'EXPERIENCE_DECK.LOG',
+      activeCardLabel: 'KARTU AKTIF',
+      prevBtn: 'SEBELUMNYA',
+      nextBtn: 'BERIKUTNYA',
+      clickHint: 'Klik kartu untuk lanjut →',
+      credentialLabel: 'ID Kredensial',
+      viewCredential: 'Lihat Sertifikat',
+      filters: {
+        all: 'Semua',
+        certification: 'Lisensi & Sertifikasi',
+        experience: 'Pengalaman',
+      },
+      typeBadge: {
+        certification: 'SERTIFIKASI',
+        experience: 'PENGALAMAN',
+      },
     },
     projects: {
       sectionTitle: 'CONTENTS',

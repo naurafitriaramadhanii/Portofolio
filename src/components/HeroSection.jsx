@@ -54,7 +54,7 @@ export default function HeroSection({ t }) {
             <span className="absolute -bottom-1.5 -left-1.5 h-3 w-3 border-2 border-blue-600 bg-white dark:border-sky-400" />
             <span className="absolute -bottom-1.5 -right-1.5 h-3 w-3 border-2 border-blue-600 bg-white dark:border-sky-400" />
 
-            <h1 className="hero-title-shadow text-center font-sans text-4xl font-extrabold leading-none tracking-[0.12em] text-blue-700 sm:text-6xl md:text-7xl dark:text-sky-200">
+            <h1 className="hero-title-shadow text-center font-bitmap text-5xl font-bold leading-none tracking-[0.08em] text-blue-700 sm:text-6xl md:text-7xl dark:text-sky-200">
               PORTOFOLIO
             </h1>
           </div>

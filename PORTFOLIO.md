@@ -30,6 +30,24 @@ During my studies, I have developed an understanding of programming, database ma
 
 ---
 
+## Licenses & Certifications
+
+1. **Data Structure and Algorithms in Python** — *DataCamp* (Issued Nov 2026)
+2. **Data Analysis: Fullstack Intensive Bootcamp — Batch 30** — *MySkill* (Issued Nov 2026 · Credential ID `MS-11/11/2026-xaep5RJ2p7GBwIK7kGn4`)
+3. **Microsoft Excel Basic to Advanced: Fullstack Intensive Bootcamp — Batch 30** — *MySkill* (Issued Dec 2025 · Credential ID `MS-8/12/2025-pzcf0erMlTueBb519anW`)
+
+## Experience
+
+- **Expert Staff of Finance** — *MABA CUP ITS* (Sep 2026 – Present)
+- **Vice Chairperson** — *Ikatan Silaturahmi Alumni Husnul Khotimah Surabaya* (Jul 2025 – Present)
+- **Public Relations Staff** — *Pekan Raya Statistika ITS* (Apr 2026 – Oct 2026)
+- **Secretariat Staff** — *GERIGI X UKM EXPO ITS* (Jun 2026 – Aug 2026)
+- **Event Division Staff** — *INI LHO ITS! Forum Daerah Cirebon* (Nov 2025 – Feb 2026)
+- **Deputy Chairperson I** — *Majelis Perwakilan Santri (MPS)* (Jul 2023 – Jul 2024)
+- **Event Coordinator** — *Cirebon Islamic Student Association* (Jul 2023 – Jul 2024)
+
+---
+
 ## Projects (GitHub Repositories)
 
 Auto-synced from [`@naurafitriaramadhanii`](https://github.com/naurafitriaramadhanii):
