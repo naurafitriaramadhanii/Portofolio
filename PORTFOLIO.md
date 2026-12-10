@@ -14,13 +14,13 @@ During my studies, I have developed an understanding of programming, database ma
 ### Education
 
 - **Institut Teknologi Sepuluh Nopember (ITS)**  
-  Bachelor of Science — Major Data Science *(Undergraduate Student)*
+  Bachelor of Science — Data Science *(Undergraduate Student)*
 
 ---
 
 ## Technical Skills & Tools
 
-- **Programming:** Python, R
+- **Programming:** Python, R, C++
 - **Database Management:** SQL, MySQL, PostgreSQL
 - **Data Visualization & Business Intelligence:** Microsoft Power BI, Microsoft Excel
 - **Google Workspace:** Google Sheets, Google Docs, Google Slides

@@ -21,7 +21,7 @@ export default function AboutSection({ lang, t }) {
               <div className="relative w-full max-w-[270px] -rotate-1 rounded-2xl border-2 border-slate-900 bg-sticker-yellow p-3.5 shadow-sticker transition duration-300 hover:rotate-0">
                 <div className="mb-2 flex items-center justify-between px-1">
                   <span className="font-mono text-[11px] font-bold tracking-widest text-slate-900">
-                    ID CARD // 2026
+                    ID CARD
                   </span>
                   <Sparkles className="h-4 w-4 text-sticker-pink" />
                 </div>
@@ -33,7 +33,7 @@ export default function AboutSection({ lang, t }) {
                       src={PROFILE.avatarPath}
                       alt={PROFILE.name}
                       onError={() => setImgFailed(true)}
-                      className="h-full w-full object-cover"
+                      className="h-full w-full object-cover object-top"
                     />
                   ) : (
                     <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-blue-50 via-paper to-amber-50 p-4 text-center dark:from-slate-800 dark:via-slate-900 dark:to-slate-800">

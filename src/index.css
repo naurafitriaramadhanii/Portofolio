@@ -106,3 +106,12 @@
 .dark .pixel-shadow-blue {
   text-shadow: 4px 4px 0px #020617;
 }
+
+/* Crisp Hero Title Shadow */
+.hero-title-shadow {
+  text-shadow: 3px 3px 0px #bfdbfe;
+}
+
+.dark .hero-title-shadow {
+  text-shadow: 3px 3px 0px #0f172a;
+}

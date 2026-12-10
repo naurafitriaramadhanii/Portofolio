@@ -100,9 +100,9 @@ export default function ContactSection({ t }) {
     <section id="contact" className="px-4 py-12 md:py-16">
       <div className="mx-auto max-w-5xl">
         <div className="relative rounded-3xl border-2 border-slate-900 bg-graph-paper p-6 shadow-paper sm:p-10 dark:border-slate-500">
-          {/* Top Pink Tape / Sticker */}
-          <div className="mx-auto -mt-9 mb-6 w-36 -rotate-1 rounded border-2 border-slate-900 bg-sticker-yellow py-1 text-center font-mono text-xs font-bold text-slate-900 shadow-stickerSm">
-            POSTCARD // 2026
+          {/* Top Yellow Tape / Sticker */}
+          <div className="mx-auto -mt-9 mb-6 w-fit -rotate-1 rounded border-2 border-slate-900 bg-sticker-yellow px-4 py-1 text-center font-mono text-xs font-bold text-slate-900 shadow-stickerSm">
+            POSTCARD
           </div>
 
           <div className="grid grid-cols-1 gap-8 md:grid-cols-12">

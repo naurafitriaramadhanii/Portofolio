@@ -23,9 +23,6 @@ export default function Navbar({ lang, setLang, darkMode, setDarkMode, t }) {
             N
           </span>
           <span>NAURA</span>
-          <span className="rounded bg-sticker-pink px-1.5 py-0.5 text-[10px] text-white">
-            .26
-          </span>
         </a>
 
         {/* Desktop Links */}

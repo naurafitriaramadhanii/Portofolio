@@ -1,6 +1,6 @@
 export const PROFILE = {
   name: 'Naura Fitria Ramadhani',
-  shortTag: 'NFR.26',
+  shortTag: 'NFR',
   email: 'naurafitriaramadhanii@gmail.com',
   githubUsername: 'naurafitriaramadhanii',
   avatarPath: '/profile.jpg',
@@ -11,8 +11,8 @@ export const PROFILE = {
   },
   education: {
     institution: 'Institut Teknologi Sepuluh Nopember (ITS)',
-    degreeEn: 'Bachelor of Science — Major Data Science',
-    degreeId: 'Sarjana Sains (S.Si.) — Jurusan Sains Data',
+    degreeEn: 'Bachelor of Science — Data Science',
+    degreeId: 'Sarjana Sains (S.Si.) — Sains Data',
     statusEn: 'Undergraduate Student',
     statusId: 'Mahasiswa S1',
   },
@@ -22,7 +22,7 @@ export const PROFILE = {
       labelEn: 'Programming',
       labelId: 'Pemrograman',
       color: 'bg-blue-100 text-blue-900 border-blue-400 dark:bg-blue-950/70 dark:text-blue-200 dark:border-blue-700',
-      items: ['Python', 'R'],
+      items: ['Python', 'R', 'C++'],
     },
     {
       id: 'database',
@@ -78,14 +78,13 @@ export const TRANSLATIONS = {
       contact: 'Contact',
     },
     hero: {
-      stickerYear: '2026',
       kicker: 'DATA SCIENCE PORTFOLIO',
       headline:
         'Data Science Undergraduate at Institut Teknologi Sepuluh Nopember (ITS) | Interested in Data Science | Data Analytics, Statistical Analysis & Business Intelligence',
       ctaProjects: 'Explore Projects',
       ctaContact: 'Get in Touch',
       pills: [
-        'Python & R',
+        'Python, R & C++',
         'SQL / PostgreSQL',
         'Power BI & Excel',
         'EDA & Forecasting',
@@ -159,14 +158,13 @@ export const TRANSLATIONS = {
       contact: 'Kontak',
     },
     hero: {
-      stickerYear: '2026',
       kicker: 'PORTOFOLIO SAINS DATA',
       headline:
         'Mahasiswa S1 Sains Data di Institut Teknologi Sepuluh Nopember (ITS) | Tertarik pada Data Science | Data Analytics, Analisis Statistika & Business Intelligence',
       ctaProjects: 'Lihat Proyek',
       ctaContact: 'Hubungi Saya',
       pills: [
-        'Python & R',
+        'Python, R & C++',
         'SQL / PostgreSQL',
         'Power BI & Excel',
         'EDA & Forecasting',

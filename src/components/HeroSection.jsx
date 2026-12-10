@@ -38,27 +38,24 @@ export default function HeroSection({ t }) {
             </svg>
           </div>
 
-          {/* Kicker + Year Sticker */}
+          {/* Kicker */}
           <div className="mb-5 flex flex-wrap items-center justify-center gap-3">
             <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-slate-900 bg-white px-3.5 py-1 font-mono text-xs font-bold tracking-wider text-slate-900 shadow-stickerSm dark:border-slate-500 dark:bg-slate-800 dark:text-sky-300">
               <Sparkles className="h-3.5 w-3.5 text-sticker-pink" />
               {t.hero.kicker}
             </span>
-            <span className="-rotate-3 rounded-lg border-2 border-slate-900 bg-sticker-pink px-3 py-1 font-pixel text-xs font-bold text-white shadow-stickerSm">
-              {t.hero.stickerYear}
-            </span>
           </div>
 
-          {/* Selection Bounding Box around Pixel Title (matching reference) */}
-          <div className="relative mx-auto mb-6 max-w-fit border-2 border-dashed border-blue-600 px-5 py-3 sm:px-9 sm:py-4 dark:border-sky-400">
+          {/* Selection Bounding Box around Title */}
+          <div className="relative mx-auto mb-6 max-w-fit border-2 border-dashed border-blue-600 bg-paper/85 px-6 py-4 sm:px-10 sm:py-5 dark:border-sky-400 dark:bg-slate-900/75">
             {/* 4 Corner Handles */}
             <span className="absolute -left-1.5 -top-1.5 h-3 w-3 border-2 border-blue-600 bg-white dark:border-sky-400" />
             <span className="absolute -right-1.5 -top-1.5 h-3 w-3 border-2 border-blue-600 bg-white dark:border-sky-400" />
             <span className="absolute -bottom-1.5 -left-1.5 h-3 w-3 border-2 border-blue-600 bg-white dark:border-sky-400" />
             <span className="absolute -bottom-1.5 -right-1.5 h-3 w-3 border-2 border-blue-600 bg-white dark:border-sky-400" />
 
-            <h1 className="pixel-shadow-blue text-center font-pixel text-4xl font-bold tracking-wider text-blue-600 sm:text-6xl md:text-7xl dark:text-sky-300">
-              PORTFOLIO
+            <h1 className="hero-title-shadow text-center font-sans text-4xl font-extrabold leading-none tracking-[0.12em] text-blue-700 sm:text-6xl md:text-7xl dark:text-sky-200">
+              PORTOFOLIO
             </h1>
           </div>
 

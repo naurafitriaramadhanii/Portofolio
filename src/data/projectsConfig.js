@@ -57,7 +57,7 @@ export const FALLBACK_REPOS = [
     topics: ['data-science', 'tsdw'],
     stargazers_count: 0,
     forks_count: 0,
-    updated_at: '2026-01-01T00:00:00Z',
+    updated_at: null,
     fork: false,
   },
   {
@@ -69,7 +69,7 @@ export const FALLBACK_REPOS = [
     topics: ['data-structures', 'algorithms'],
     stargazers_count: 0,
     forks_count: 0,
-    updated_at: '2026-01-01T00:00:00Z',
+    updated_at: null,
     fork: false,
   },
   {
@@ -81,7 +81,7 @@ export const FALLBACK_REPOS = [
     topics: ['rsa', 'cryptography'],
     stargazers_count: 0,
     forks_count: 0,
-    updated_at: '2026-01-01T00:00:00Z',
+    updated_at: null,
     fork: false,
   },
   {
@@ -93,7 +93,7 @@ export const FALLBACK_REPOS = [
     topics: ['portfolio', 'react', 'vite'],
     stargazers_count: 0,
     forks_count: 0,
-    updated_at: '2026-01-01T00:00:00Z',
+    updated_at: null,
     fork: false,
   },
 ];
