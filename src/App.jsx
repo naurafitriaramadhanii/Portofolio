@@ -7,8 +7,11 @@ import ExperienceSection from './components/ExperienceSection';
 import ProjectsSection from './components/ProjectsSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
+import useSectionScroll from './hooks/useSectionScroll';
 
 export default function App() {
+  useSectionScroll();
+
   const [lang, setLang] = useState(() => {
     try {
       return localStorage.getItem('nfr_lang') || 'en';

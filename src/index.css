@@ -7,6 +7,10 @@
     scroll-behavior: smooth;
     font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
   }
+
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
 }
 
 /* Blueprint / Cutting-Mat Grid Background */

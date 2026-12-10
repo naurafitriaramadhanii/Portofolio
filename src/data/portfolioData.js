@@ -53,6 +53,13 @@ export const PROFILE = {
       items: ['Data Cleaning', 'Exploratory Data Analysis (EDA)', 'Statistical Analysis'],
     },
     {
+      id: 'statsoftware',
+      labelEn: 'Statistical Software',
+      labelId: 'Perangkat Lunak Statistik',
+      color: 'bg-teal-100 text-teal-900 border-teal-400 dark:bg-teal-950/60 dark:text-teal-200 dark:border-teal-700',
+      items: ['Minitab', 'IBM SPSS'],
+    },
+    {
       id: 'engineering',
       labelEn: 'Data Engineering',
       labelId: 'Rekayasa Data',
@@ -89,6 +96,7 @@ export const TRANSLATIONS = {
         'SQL / PostgreSQL',
         'Power BI & Excel',
         'EDA & Forecasting',
+        'Minitab & IBM SPSS',
       ],
     },
     about: {
@@ -191,6 +199,7 @@ export const TRANSLATIONS = {
         'SQL / PostgreSQL',
         'Power BI & Excel',
         'EDA & Forecasting',
+        'Minitab & IBM SPSS',
       ],
     },
     about: {

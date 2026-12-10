@@ -25,6 +25,7 @@ During my studies, I have developed an understanding of programming, database ma
 - **Data Visualization & Business Intelligence:** Microsoft Power BI, Microsoft Excel
 - **Google Workspace:** Google Sheets, Google Docs, Google Slides
 - **Data Analysis:** Data Cleaning, Exploratory Data Analysis (EDA), Statistical Analysis
+- **Statistical Software:** Minitab, IBM SPSS
 - **Data Engineering:** ETL Processes, Data Warehousing
 - **Statistical Methods:** Regression Analysis, Time Series Forecasting
 
